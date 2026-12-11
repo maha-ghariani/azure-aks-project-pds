@@ -31,4 +31,4 @@ worker_node_taints = []
 
 # External DNS zone 
 dns_zone_name = "aks.mahaghariani.com"
-dns_zone_rg_name = "azure-terraform"
+dns_zone_rg_name = "azure-aks-project-pds-rg"
