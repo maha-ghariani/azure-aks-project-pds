@@ -6,7 +6,7 @@ tags = {
 }
 vnet_address_space = ["10.10.0.0/16"]
 aks_subnet_address_prefix = ["10.10.0.0/21"]
-cluster_version = "1.33.3"
+cluster_version = "1.35"
 private_cluster_enabled = false
 
 # master nodes
