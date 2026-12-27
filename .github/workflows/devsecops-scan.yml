@@ -12,4 +12,4 @@ permissions:
 
 jobs:
   infrastructure-scan:
-    uses: maha-ghariani/aks-devsecops-pds/.github/workflows/security-config-scan.yml@27f77e90aff1b49314f446a6df6a6dbbb39ed0f3
+    uses: maha-ghariani/aks-devsecops-pds/.github/workflows/security-config-scan.yml@1a08ec8035208b6aff1644dc84ccad5660d32991
