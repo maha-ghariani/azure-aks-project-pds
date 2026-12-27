@@ -1,0 +1,15 @@
+name: DevSecOps configuration scan
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  infrastructure-scan:
+    uses: maha-ghariani/aks-devsecops-pds/.github/workflows/security-config-scan.yml@27f77e90aff1b49314f446a6df6a6dbbb39ed0f3
