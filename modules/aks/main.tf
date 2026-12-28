@@ -7,6 +7,8 @@ resource "azurerm_kubernetes_cluster" "aks-cluster" {
   kubernetes_version  = var.cluster_version
   node_resource_group = "${var.fullname}-aks-nodes-rg-${var.env}"
   private_cluster_enabled = var.private_cluster_enabled
+  role_based_access_control_enabled = true
+  azure_policy_enabled = true
   tags = {
     "environment" = var.env
     "created_by"  = var.fullname
@@ -48,6 +50,7 @@ resource "azurerm_kubernetes_cluster" "aks-cluster" {
     network_plugin = "azure"
     network_plugin_mode = "overlay"
     network_data_plane = "cilium"
+    network_policy = "cilium"
     pod_cidr = "10.244.0.0/16"
     service_cidr = "10.0.0.0/16"
     dns_service_ip = "10.0.0.10"
